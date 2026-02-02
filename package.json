@@ -1,0 +1,25 @@
+{
+  "name": "md2pdf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "dev:web": "pnpm --filter @md2pdf/web dev",
+    "dev:api": "pnpm --filter @md2pdf/api dev",
+    "build": "pnpm -r build",
+    "build:packages": "pnpm --filter @md2pdf/shared --filter @md2pdf/renderer build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
